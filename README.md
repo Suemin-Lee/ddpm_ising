@@ -22,7 +22,7 @@ pip install numpy matplotlib seaborn torch einops tqdm denoising-diffusion-pytor
 
 ## Run in Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_GOOGLE_COLAB_LINK_HERE)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1iZejrddafOX0qcb72gqCr0QWZGaTST92?authuser=2#scrollTo=rNHGGAWjOMU5)
 
 Open the notebook in Google Colab using the link above. Mount Google Drive and
 update the working directory cell to point to this project folder:
